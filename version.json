@@ -2,7 +2,20 @@
   "schema_version": 1,
   "channels": {
     "stable": {
-      "windows": {}
+      "windows": {
+        "nsfw_full": {
+          "version": "0.5.80",
+          "changelog": [
+            "Added automatic and manual update checks.",
+            "Added the Updates section in Settings and the Update Available button."
+          ],
+          "important_update": false,
+          "links": {
+            "vgen": "https://vgen.co/SoftTissue",
+            "kofi": "https://ko-fi.com/softtissue"
+          }
+        }
+      }
     },
     "beta": {
       "windows": {}
